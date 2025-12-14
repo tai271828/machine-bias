@@ -1,0 +1,3 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/../../venv-stochastic.simulation/bin/python"
+}
